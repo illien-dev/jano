@@ -15,7 +15,7 @@ con imágenes en movimiento, en oscuro y claro, con tus propios colores.</b></p>
 <p align="center">
   <a href="#instalación"><img alt="Skill para agentes: Claude Code, Codex y otros" src="https://img.shields.io/badge/agent%20skill-Claude%20Code%20%C2%B7%20Codex-1D6A99?style=flat-square&labelColor=0F1115"></a>
   <a href="#qué-obtienes"><img alt="Resultado: texto del README e imágenes SVG animadas, en oscuro y claro" src="https://img.shields.io/badge/output-README%20%2B%20animated%20SVG-1D6A99?style=flat-square&labelColor=0F1115"></a>
-  <a href="https://github.com/ilien-dev/jano/releases"><img alt="Última versión" src="https://img.shields.io/github/v/release/ilien-dev/jano?style=flat-square&label=version&color=0F1115"></a>
+  <a href="https://github.com/illien-dev/jano/releases"><img alt="Última versión" src="https://img.shields.io/github/v/release/illien-dev/jano?style=flat-square&label=version&color=0F1115"></a>
   <a href="LICENSE"><img alt="Licencia: MIT" src="https://img.shields.io/badge/license-MIT-0F1115?style=flat-square"></a>
 </p>
 
@@ -54,28 +54,28 @@ Las imágenes son archivos normales que se reproducen en GitHub, sin instalar ni
   <img src="assets/es/readme/audience-light.svg" alt="Tres portadas pequeñas lado a lado, cada una con sus colores. Una luz pasa de una a otra: en Anzu un libro pierde su candado y se vuelve un archivo EPUB, en Sharur una respuesta larga se encoge a una corta, en Svipall una página atraviesa un muro hasta un agente de IA. Debajo de cada una, el tipo de proyecto." width="100%">
 </picture></p>
 
-Para cualquiera con un proyecto en GitHub que quiera que la gente lo entienda sin leer el código: una app, una herramienta, un conjunto de archivos. Jano elige la imagen según el tipo de proyecto, así que no salen dos iguales. Aquí hay tres que dibujó, [Anzu](https://github.com/ilien-dev/anzu), [Sharur](https://github.com/ilien-dev/sharur) y [Svipall](https://github.com/ilien-dev/svipall), tal como se ven en sus propias páginas:
+Para cualquiera con un proyecto en GitHub que quiera que la gente lo entienda sin leer el código: una app, una herramienta, un conjunto de archivos. Jano elige la imagen según el tipo de proyecto, así que no salen dos iguales. Aquí hay tres que dibujó, [Anzu](https://github.com/illien-dev/anzu), [Sharur](https://github.com/illien-dev/sharur) y [Svipall](https://github.com/illien-dev/svipall), tal como se ven en sus propias páginas:
 
 <p align="center">
-<a href="https://github.com/ilien-dev/anzu"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/anzu/hero-dark.svg"><img src="examples/anzu/hero-light.svg" alt="Banner de Anzu: libros de Kindle con candado pasan por la app y salen como archivos EPUB." width="32%"></picture></a>
-<a href="https://github.com/ilien-dev/sharur"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/sharur/hero-dark.svg"><img src="examples/sharur/hero-light.svg" alt="Banner de Sharur: un archivo de instrucciones reduce una respuesta larga del asistente a unas pocas líneas." width="32%"></picture></a>
-<a href="https://github.com/ilien-dev/svipall"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/svipall/hero-dark.svg"><img src="examples/svipall/hero-light.svg" alt="Banner de Svipall: a un agente de IA lo detiene un muro, pasa con un navegador y recibe la página." width="32%"></picture></a>
+<a href="https://github.com/illien-dev/anzu"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/anzu/hero-dark.svg"><img src="examples/anzu/hero-light.svg" alt="Banner de Anzu: libros de Kindle con candado pasan por la app y salen como archivos EPUB." width="32%"></picture></a>
+<a href="https://github.com/illien-dev/sharur"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/sharur/hero-dark.svg"><img src="examples/sharur/hero-light.svg" alt="Banner de Sharur: un archivo de instrucciones reduce una respuesta larga del asistente a unas pocas líneas." width="32%"></picture></a>
+<a href="https://github.com/illien-dev/svipall"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/svipall/hero-dark.svg"><img src="examples/svipall/hero-light.svg" alt="Banner de Svipall: a un agente de IA lo detiene un muro, pasa con un navegador y recibe la página." width="32%"></picture></a>
 </p>
 
-<p align="center"><b><a href="https://jano.ilien.dev/es/#gallery">Mira las siete portadas en movimiento</a></b></p>
+<p align="center"><b><a href="https://jano.illien.dev/es/#gallery">Mira las siete portadas en movimiento</a></b></p>
 
 ## Instalación
 
 Un comando, para Claude Code, Codex, Cursor, Gemini CLI y los demás asistentes que admite la herramienta [skills](https://skills.sh):
 
 ```sh
-npx skills add ilien-dev/jano
+npx skills add illien-dev/jano
 ```
 
 O, dentro de Claude Code, como plugin:
 
 ```text
-/plugin marketplace add ilien-dev/jano
+/plugin marketplace add illien-dev/jano
 /plugin install jano@jano
 ```
 

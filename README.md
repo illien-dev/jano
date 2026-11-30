@@ -15,7 +15,7 @@ with moving pictures, in dark and light, in your own colours.</b></p>
 <p align="center">
   <a href="#install"><img alt="Agent skill for Claude Code, Codex and others" src="https://img.shields.io/badge/agent%20skill-Claude%20Code%20%C2%B7%20Codex-1D6A99?style=flat-square&labelColor=0F1115"></a>
   <a href="#what-you-get"><img alt="Output: README text and animated SVG pictures in dark and light" src="https://img.shields.io/badge/output-README%20%2B%20animated%20SVG-1D6A99?style=flat-square&labelColor=0F1115"></a>
-  <a href="https://github.com/ilien-dev/jano/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/ilien-dev/jano?style=flat-square&label=version&color=0F1115"></a>
+  <a href="https://github.com/illien-dev/jano/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/illien-dev/jano?style=flat-square&label=version&color=0F1115"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-0F1115?style=flat-square"></a>
 </p>
 
@@ -54,28 +54,28 @@ The pictures are ordinary image files that play on GitHub, with nothing to insta
   <img src="assets/readme/audience-light.svg" alt="Three small front pages side by side, each in its own colours. A light moves from one to the next: on Anzu a book loses its lock and becomes an EPUB file, on Sharur a long reply shrinks to a short one, on Svipall a page gets through a wall to an AI agent. Under each, the kind of project: a book app, a writing style for AI, a web tool for AI." width="100%">
 </picture></p>
 
-Anyone with a project on GitHub who wants people to get it without reading the code: an app, a tool, a set of files. Jano picks the picture for the kind of project, so no two come out alike. Here are three it drew, [Anzu](https://github.com/ilien-dev/anzu), [Sharur](https://github.com/ilien-dev/sharur) and [Svipall](https://github.com/ilien-dev/svipall), playing as they do on their own pages:
+Anyone with a project on GitHub who wants people to get it without reading the code: an app, a tool, a set of files. Jano picks the picture for the kind of project, so no two come out alike. Here are three it drew, [Anzu](https://github.com/illien-dev/anzu), [Sharur](https://github.com/illien-dev/sharur) and [Svipall](https://github.com/illien-dev/svipall), playing as they do on their own pages:
 
 <p align="center">
-<a href="https://github.com/ilien-dev/anzu"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/anzu/hero-dark.svg"><img src="examples/anzu/hero-light.svg" alt="Anzu hero: locked Kindle books pass through the app and come out as EPUB files." width="32%"></picture></a>
-<a href="https://github.com/ilien-dev/sharur"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/sharur/hero-dark.svg"><img src="examples/sharur/hero-light.svg" alt="Sharur hero: one instruction file cuts a long assistant reply down to a few lines." width="32%"></picture></a>
-<a href="https://github.com/ilien-dev/svipall"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/svipall/hero-dark.svg"><img src="examples/svipall/hero-light.svg" alt="Svipall hero: an AI agent is turned away at a wall, gets through with a browser and receives the page." width="32%"></picture></a>
+<a href="https://github.com/illien-dev/anzu"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/anzu/hero-dark.svg"><img src="examples/anzu/hero-light.svg" alt="Anzu hero: locked Kindle books pass through the app and come out as EPUB files." width="32%"></picture></a>
+<a href="https://github.com/illien-dev/sharur"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/sharur/hero-dark.svg"><img src="examples/sharur/hero-light.svg" alt="Sharur hero: one instruction file cuts a long assistant reply down to a few lines." width="32%"></picture></a>
+<a href="https://github.com/illien-dev/svipall"><picture><source media="(prefers-color-scheme: dark)" srcset="examples/svipall/hero-dark.svg"><img src="examples/svipall/hero-light.svg" alt="Svipall hero: an AI agent is turned away at a wall, gets through with a browser and receives the page." width="32%"></picture></a>
 </p>
 
-<p align="center"><b><a href="https://jano.ilien.dev/#gallery">See all seven front pages, moving</a></b></p>
+<p align="center"><b><a href="https://jano.illien.dev/#gallery">See all seven front pages, moving</a></b></p>
 
 ## Install
 
 One command, for Claude Code, Codex, Cursor, Gemini CLI and the other assistants the [skills](https://skills.sh) tool supports:
 
 ```sh
-npx skills add ilien-dev/jano
+npx skills add illien-dev/jano
 ```
 
 Or, inside Claude Code, as a plugin:
 
 ```text
-/plugin marketplace add ilien-dev/jano
+/plugin marketplace add illien-dev/jano
 /plugin install jano@jano
 ```
 
