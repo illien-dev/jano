@@ -1,6 +1,6 @@
 {
   "name": "Jano",
-  "repo": "ilien-dev/jano",
+  "repo": "illien-dev/jano",
   "defaultBranch": "main",
   "purpose": "makes a repository's README explain itself: it plans the sections, writes the text to measured rules, draws a looping animated SVG hero and scenes in dark and light, and cuts the social preview from that hero.",
   "shipped": [
